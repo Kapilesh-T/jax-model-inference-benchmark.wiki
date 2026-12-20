@@ -31,3 +31,7 @@ bash scripts/repro.sh
 Use the documented Python 3.12 CPU environment; inspect scripts before execution. No GPU performance or production readiness is claimed. Development was AI-assisted and independent validation remains a learning milestone.
 
 [Latest release](https://github.com/Kapilesh-T/jax-model-inference-benchmark/releases/latest) · [CI history](https://github.com/Kapilesh-T/jax-model-inference-benchmark/actions) · [Discussions](https://github.com/Kapilesh-T/jax-model-inference-benchmark/discussions) · [Contributing](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/CONTRIBUTING.md)
+
+## Learner CPU timing exercise
+
+[First-call vs second-call JAX JIT report on DEV](https://dev.to/kapilesh/jax-jit-on-a-cpu-my-first-call-vs-second-call-timing-experiment-4mmf) (20 December 2026): a separate Google Colab CPU matrix exercise recorded first and second timed calls of approximately 13.26 ms and 1.33 ms. Two observations illustrate why first-call and steady-state timing must be distinguished; cache state was not controlled. The article was AI-generated from the learner’s actual notebook output, not a reproduction of the full CI benchmark or a GPU performance claim.
